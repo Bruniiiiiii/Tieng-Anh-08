@@ -3967,7 +3967,7 @@ async function renderAudioManager() {
       <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:12px;">
         <label class="btn btn-primary btn-sm" style="margin:0;">
           📁 Tải MP3 lên (lưu IndexedDB)
-          <input type="file" accept="audio/*" hidden onchange="uploadSlotAudio('${meta.slotId}', this)">
+          <input type="file" accept="Audio/*" hidden onchange="uploadSlotAudio('${meta.slotId}', this)">
         </label>
         <div style="display:flex; gap:6px; flex:1; min-width:220px;">
           <input class="input" style="padding:7px 10px; font-size:13px;" id="url-in-${meta.slotId}" type="url" placeholder="Hoặc dán URL file MP3 trực tuyến..." value="${esc(urlMap[meta.slotId] || "")}">
